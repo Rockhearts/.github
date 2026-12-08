@@ -41,5 +41,5 @@
 
 ## 開発者向けリソース
 
-- [Git 開発ガイドライン](./docs/git-workflow.md) - ブランチ運用と開発フローについて
-- [コーディングガイドライン](https://github.com/Rockhearts/coding-guideline) - 社内のコーディング規約
+- [Git 開発ガイドライン](https://github.com/Rockhearts/guidelines/blob/main/git/git-workflow.md) - ブランチ運用と開発フローについて
+- [コーディングガイドライン](https://github.com/Rockhearts/guidelines) - 社内のコーディング規約
